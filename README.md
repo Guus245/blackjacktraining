@@ -1,0 +1,2 @@
+# blackjacktraining
+training for vlackjack
